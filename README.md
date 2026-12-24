@@ -30,7 +30,7 @@ Merge commits and automation bots such as Dependabot and Renovate are left out. 
 - Signing is voluntary, and some tools do it by default while others do not. The numbers show the least AI use there can be, and they do not rank the tools.
 - One signature can stand for one line or for a whole feature.
 - Personal agent accounts that do not name a tool, such as `kitten-agent` in Expo, are not counted as signed. We saw about 130 such commits in the last period.
-- The projects were chosen by hand because web product teams build on them. They do not stand for all open source.
+- The projects were chosen by hand because web product teams build on them. They do not stand for all open source. One of the 93, Terraform, has been source available under the Business Source License since 2023. It is kept because product teams use it.
 - The month is the date the commit was made final. A squashed pull request counts as one commit.
 
 ## Earlier work
