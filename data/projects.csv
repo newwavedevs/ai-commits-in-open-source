@@ -16,13 +16,10 @@ elastic/logstash,185,0,143,1,131,4,102,17,0.1667
 elixir-ecto/ecto,67,0,45,0,44,0,78,0,0.0
 encode/django-rest-framework,39,0,67,0,54,0,107,1,0.0093
 encode/httpx,8,0,11,0,1,0,6,0,0.0
-encode/uvicorn,27,0,46,0,76,0,89,2,0.0225
 eslint/eslint,307,0,266,0,228,6,274,9,0.0328
 evanw/esbuild,85,0,102,0,66,0,34,0,0.0
 expo/expo,2098,0,2433,0,3598,56,4410,475,0.1077
 expressjs/express,54,0,23,0,30,1,19,3,0.1579
-facebook/react,726,0,706,0,292,2,340,71,0.2088
-facebook/react-native,3160,0,1853,0,1621,1,2242,124,0.0553
 fastapi/fastapi,231,0,304,0,378,2,258,1,0.0039
 FasterXML/jackson-databind,397,0,408,0,589,9,664,193,0.2907
 fastify/fastify,210,0,89,0,155,4,220,8,0.0364
@@ -37,6 +34,7 @@ hotwired/stimulus,6,0,1,0,5,0,69,13,0.1884
 hotwired/turbo,28,0,51,0,33,1,84,4,0.0476
 jestjs/jest,140,0,91,1,111,0,152,0,0.0
 junit-team/junit-framework,681,0,559,0,213,0,191,0,0.0
+Kludex/uvicorn,27,0,46,0,76,0,89,2,0.0225
 labstack/echo,8,0,39,12,73,8,124,26,0.2097
 laravel/framework,945,0,933,3,1166,22,1385,121,0.0874
 lodash/lodash,0,0,19,0,22,0,3,0,0.0
@@ -60,6 +58,8 @@ rabbitmq/rabbitmq-server,676,0,762,0,994,5,1446,16,0.0111
 radix-ui/primitives,258,0,38,0,111,0,263,2,0.0076
 rails/rails,624,0,939,1,967,15,2409,351,0.1457
 react-hook-form/react-hook-form,95,0,94,0,158,31,414,30,0.0725
+react/react,726,0,706,0,292,2,340,71,0.2088
+react/react-native,3160,0,1853,0,1621,1,2242,124,0.0553
 redis/redis,333,0,200,0,301,9,366,62,0.1694
 redis/redis-py,132,0,96,3,112,3,387,19,0.0491
 reduxjs/redux,27,0,32,0,28,0,113,0,0.0
