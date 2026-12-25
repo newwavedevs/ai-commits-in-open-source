@@ -37,6 +37,8 @@ Merge commits and automation bots such as Dependabot and Renovate are left out. 
 
 [RedMonk](https://redmonk.com/sogrady/2026/07/30/writing-open-source/) and [Andrew Nesbitt](https://nesbitt.io/2026/08/06/a-year-of-ai-disclosure-in-critical-packages.html) measured this before us. We checked our script against [Nesbitt's open data](https://github.com/andrew/critical-ai-scan). In the 63 projects we share, over the same dates, his data marks 2,187 commits. Our script found 2,141 of them and 305 more. Of the 46 it does not count, 30 are curl commits where `Assisted-by` credits a person, and 16 are react-router commits with an `Assisted-By: devx/...` line, which does not name an AI tool.
 
+A study of 128,018 GitHub projects, [Agentic Much? Adoption of Coding Agents on GitHub](https://arxiv.org/abs/2601.18341), estimated that 22% to 29% of them had adopted a coding agent by February 2026. It counts projects and we count commits, so the two figures cannot be compared. A [census of more than 180 million repositories](https://arxiv.org/abs/2606.24429) by Arsham Khosravani and Audris Mockus found Claude Code ahead of every other agent, with 886,122 commits in 17,295 projects up to April 2026. It uses another sample and other methods than ours, so the figures are not the same measurement.
+
 ## License
 
 Code: [MIT](LICENSE). Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If you use the numbers, please link to this repository.

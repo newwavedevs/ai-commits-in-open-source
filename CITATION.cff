@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use these numbers, please cite this repository.
+type: dataset
+title: 'AI Commits in Open Source: data for 93 projects, January 2025 to 24 December 2026'
+authors:
+  - name: New Wave Devs
+    website: https://newwavedevs.com/
+version: '1.0'
+date-released: 2026-12-25
+license: CC-BY-4.0
+url: https://github.com/newwavedevs/ai-commits-in-open-source
+keywords:
+  - open source
+  - git
+  - commits
+  - AI coding tools
+  - coding agents
