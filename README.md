@@ -43,4 +43,6 @@ A study of 128,018 GitHub projects, [Agentic Much? Adoption of Coding Agents on 
 
 Code: [MIT](LICENSE). Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If you use the numbers, please link to this repository.
 
+The scripts and this text were written with Claude Code.
+
 Made by [New Wave Devs](https://newwavedevs.com/), an IT staff augmentation company.
